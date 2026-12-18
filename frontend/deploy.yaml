@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: cloudwithvarjosh/app1-frontend:v1.0.0
+          image: vamshi1608/app1-frontend:v1.0.0
           ports:
             - containerPort: 4000
           env:
